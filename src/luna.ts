@@ -5,7 +5,8 @@ sheet.replaceSync(`
   #collection_player_selection [id^="player_selection_tile_"][role="button"] > div:nth-child(2),
   #item_edit_profile_panel div[title],
   #item_edit_profile_panel div[title] + div + div,
-  [id^="profile_pin_"][id$="_modal"] [id] > div:first-child:has(+ div img[id$="_avatar"]),
+  :is(#profile_pin_entry_modal, #profile_pin_reset_create_modal) [id] > div:first-child:not(:has(*)):has(+ div:last-child > div:last-child),
+  #profile_pin_reset_confirmation_modal div:has(+ div #reset_pin_continue) > div:nth-last-child(2),
   [data-test-id="profile_menu_display_name"],
   [data-test-id="purchase_modal_account_linked_display_name"],
   [data-test-id="global_overlay_player_details"] > div,
@@ -20,6 +21,7 @@ sheet.replaceSync(`
   #item_edit_profile_panel_avatar,
   #player_nav_avatar img,
   #profile_set_pin_prompt_modal img[id$="_avatar"],
+  #reset_pin_avatar,
   #collection_player_selection img[id$="_avatar"],
   div:has(+ [data-test-id="profile_menu_display_name"]) > img {
     pointer-events: none !important;
