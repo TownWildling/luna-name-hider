@@ -1,0 +1,12 @@
+{
+  "name": "luna-name-hider",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "check": "tsc --noEmit --strict --target es2022 src/luna.ts",
+    "build": "bun build src/luna.ts --format=iife --banner \"$(cat src/luna.meta.js)\" --outfile dist/luna-name-hider.user.js"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

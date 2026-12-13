@@ -1,0 +1,3 @@
+/dist/*
+!/dist/luna-name-hider.user.js
+/node_modules/
